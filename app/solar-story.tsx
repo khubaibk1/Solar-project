@@ -209,9 +209,8 @@ export function SolarStory(){
     <dialog ref={dialog} className="m-auto" onClick={e=>{if(e.target===dialog.current)dialog.current.close()}}>
       <article><button className="float-right" aria-label="Close" onClick={()=>dialog.current?.close()}>✕</button>
         <h2>{order?"Pre-order SUN":"Contact"}</h2>
-        <p>SUN® is a concept by Fantik Studio®. {order?"This portfolio demo doesn’t take orders.":"Get in touch with the design studio."}</p>
-        <a href="mailto:hello@fantik.studio">hello@fantik.studio ↗</a>
-        <a href="https://dribbble.com/shots/27837478-solar-energy-3d-website-sun" target="_blank" rel="noreferrer">Original design and motion ↗</a>
+        <p>{order?"Pre-orders are currently closed. Explore how SUN tracks daylight and powers your home.":"Online enquiries are currently unavailable. Explore the technology behind SUN."}</p>
+        <button className="sun-cta" onClick={()=>{dialog.current?.close();seek(stops[3])}}>Explore technology →</button>
       </article>
     </dialog>
   </main>
